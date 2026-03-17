@@ -9,7 +9,7 @@ import java.util.Map;
 
 @Repository
 public class InMemoryUserDao implements UserDao {
-    private Map<String, UserDto> users;
+    private final Map<String, UserDto> users;
 
     public InMemoryUserDao() {
         users = new HashMap<>();
