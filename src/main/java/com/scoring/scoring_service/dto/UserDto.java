@@ -2,8 +2,8 @@ package com.scoring.scoring_service.dto;
 
 import lombok.*;
 
-@Setter
-@Getter
+
+@Data
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
